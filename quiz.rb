@@ -1,0 +1,1 @@
+# Create a small quiz application with questions and answers. Three questions should be asked, and at the end, the user's score should be displayed.
